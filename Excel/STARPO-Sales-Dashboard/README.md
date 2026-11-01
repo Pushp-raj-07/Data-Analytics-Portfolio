@@ -44,6 +44,12 @@ Excel: PivotTables, Slicers, PivotCharts, Map Chart, formulas
 - Checked the Revenue, COGS and Gross Profit formulas on sample rows. They were correct.
 - Added helper columns for year, quarter and month, so I could build slicers.
 
+## Data Preparation
+
+- Checked the Revenue, COGS and Gross Profit formulas on sample rows. They were correct.
+- The data had no missing values or duplicates, so no cleaning was needed.
+- Added helper columns (Year, Quarter, Month No, Month) using YEAR, MONTH, ROUNDUP, TEXT and IFERROR formulas, so the slicers and pivot tables could work.
+
 ## Approach
 
 1. Built 10 PivotTables, one for each KPI and chart.
