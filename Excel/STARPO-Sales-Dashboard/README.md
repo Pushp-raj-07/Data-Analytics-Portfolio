@@ -43,7 +43,6 @@ Excel: PivotTables, Slicers, PivotCharts, Map Chart, formulas
 
 - Checked the Revenue, COGS and Gross Profit formulas on sample rows. They were correct.
 - Added helper columns for year, quarter and month, so I could build slicers.
-- [ADD HERE: nulls, duplicates, date or text fixes you actually did]
 
 ## Approach
 
