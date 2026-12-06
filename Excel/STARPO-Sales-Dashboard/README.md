@@ -75,5 +75,4 @@ Excel (PivotTables, PivotCharts, Slicers, Map Chart, and formulas including `YEA
 
 ---
 
-**Pushp Raj** | BBA (Marketing), Amity University Patna | [pushprajput223@gmail.com](mailto:pushprajput223@gmail.com) | Back to [Excel Projects](../README.md)
 **Pushp Raj** | BBA (Marketing), Amity University Patna | [pushprajput223@gmail.com](mailto:pushprajput223@gmail.com) | [LinkedIn](https://www.linkedin.com/in/pushpraj0) | Back to [Excel Projects](../README.md)
