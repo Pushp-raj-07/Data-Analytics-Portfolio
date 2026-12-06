@@ -677,7 +677,7 @@ GROUP BY b.Book_ID, b.Title, b.Stock;
 ```
 SQL/
 ├── README.md
-└── Online-Bookstore-Sales-Analysis/
+└── `Online Bookstore Sales Analysis (SQL)/
     ├── README.md
     ├── Bookstore_Queries.sql
     ├── Basic_Queries Questions.png      (the 11 basic questions)
