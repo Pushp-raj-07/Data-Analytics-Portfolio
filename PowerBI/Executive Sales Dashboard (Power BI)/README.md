@@ -150,4 +150,6 @@ Aspiring Data Analyst working with Excel, SQL, and Power BI.
 
 - **Email:** [pushprajput223@gmail.com](mailto:pushprajput223@gmail.com)
 - **GitHub:** [Pushp-raj-07](https://github.com/Pushp-raj-07)
+- **LinkedIn:** [Pushp Raj](https://www.linkedin.com/in/pushpraj0)
+
 - **Back to:** [Power BI Projects](../README.md) | [Main Portfolio](../../README.md)
