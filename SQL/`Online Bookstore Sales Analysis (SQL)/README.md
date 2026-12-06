@@ -706,3 +706,8 @@ SQL/
 BBA (Marketing), Amity University Patna | Patna, India
 
 Fresher building Data Analytics skills in Excel, SQL and Power BI through hands-on projects. See my other work in the main [Data-Analytics-Portfolio](../../README.md).
+
+
+
+
+[LinkedIn](https://www.linkedin.com/in/pushpraj0) | [pushprajput223@gmail.com](mailto:pushprajput223@gmail.com)
